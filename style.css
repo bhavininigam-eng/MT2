@@ -1,0 +1,172 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: white;
+}
+
+.main {
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+/* Heading */
+
+h1 {
+    border-top: 2px solid #b65c7c;
+    padding-top: 10px;
+    font-size: 28px;
+    font-weight: normal;
+    color: #333;
+}
+
+.subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 15px;
+    color: #555;
+}
+
+.underline {
+    width: 90px;
+    height: 2px;
+    background-color: steelblue;
+    margin: 18px auto 55px;
+}
+
+/* Flexbox for faculty cards */
+
+.faculty-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Individual card */
+
+.faculty-card {
+    width: 180px;
+    background-color: #ffe2b9;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+    transition: 0.3s;
+}
+
+/* Image section */
+
+.image-section {
+    background-color: #edf7ff;
+    height: 105px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-section img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+}
+
+/* Faculty information */
+
+.details {
+    padding: 12px 8px 16px;
+}
+
+.details h3 {
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+.details p {
+    font-size: 10px;
+    margin-bottom: 6px;
+    color: #444;
+}
+
+.details .department {
+    font-size: 9px;
+    margin-top: 8px;
+}
+
+.details .email {
+    font-size: 9px;
+    overflow-wrap: anywhere;
+}
+
+/* Social media icons */
+
+.social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.social span {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: #2875bb;
+    color: white;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.social span:nth-child(2) {
+    background-color: #35a9d6;
+}
+
+.social span:nth-child(3) {
+    background-color: #d64a86;
+}
+
+/* Know More button */
+
+button {
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    padding: 6px 22px;
+    font-size: 9px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #444;
+}
+
+/* Card hover effect */
+
+.faculty-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Responsive design */
+
+@media (max-width: 600px) {
+
+    .faculty-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
